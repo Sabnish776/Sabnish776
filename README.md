@@ -13,12 +13,6 @@ $ cat about.md
 I'm Sabnish, a full-stack
 developer working with Java,
 TypeScript and Python.
-
-I like questions I can answer
-with code. How does the same
-query perform across six
-databases? Can I analyse a
-chess position from a photo?
 ```
 
 ## <img src="./assets/icons/projects.svg" width="26" alt=""> Featured projects
