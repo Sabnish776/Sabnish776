@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 348" width="1040" height="348" role="img" aria-labelledby="title desc">
+  <title id="title">Sabnish Seetharaman</title>
+  <desc id="desc">Full-stack development, database benchmarking and computer vision. A holographic knight floats above a chessboard.</desc>
+  <defs>
+    <radialGradient id="sky" cx="79%" cy="55%" r="78%">
+      <stop stop-color="#084761"/><stop offset=".38" stop-color="#062237"/><stop offset="1" stop-color="#060d1a"/>
+    </radialGradient>
+    <linearGradient id="edge"><stop stop-color="#127e95"/><stop offset=".35" stop-color="#183048"/><stop offset="1" stop-color="#228699"/></linearGradient>
+    <linearGradient id="ice" x2="0.9" y2=".5"><stop stop-color="#adfff9"/><stop offset=".53" stop-color="#44f6ff"/><stop offset="1" stop-color="#38c4ff"/></linearGradient>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#17eaff" stop-opacity="0"/><stop offset="1" stop-color="#17eaff" stop-opacity=".25"/></linearGradient>
+    <linearGradient id="glass" x2="0.75" y2="1"><stop stop-color="#2feeff"/><stop offset=".49" stop-color="#097eaa"/><stop offset="1" stop-color="#07244c"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#82faff" stroke-opacity=".06"/></pattern>
+    <pattern id="squares" width="2" height="2" patternUnits="userSpaceOnUse"><path fill="#0ba9c3" fill-opacity=".24" d="M0 0h1v1H0zM1 1h1v1H1z"/><path d="M0 1H2M1 0V2M0 2V0H2" stroke="#3bf8ff" stroke-opacity=".65" stroke-width=".024" fill="none"/></pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+    <clipPath id="frame"><rect x="1" y="1" width="1038" height="346" rx="20"/></clipPath>
+    <path id="knight" d="M-56 77L-45 53 -23 31 -11 8 -29 18 -46 16 -62 26 -79 17 -82 3 -47 -35 -41 -54 -25 -62 -24 -86 -6 -71 9 -76 39 -64 66 -34 79 4 79 42 70 66 74 77Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="348" fill="url(#sky)"/>
+    <rect width="1040" height="348" fill="url(#grid)"/>
+    <g fill="#9cfbff">
+      <circle cx="476" cy="321" r="1.3" opacity=".7"/>
+      <circle cx="499" cy="12" r="1.3" opacity=".6"/>
+      <circle cx="717" cy="298" r="1.3" opacity=".6"/>
+      <circle cx="31" cy="314" r="0.6" opacity=".7"/>
+      <circle cx="56" cy="30" r="0.9" opacity=".3"/>
+      <circle cx="924" cy="58" r="0.6" opacity=".7"/>
+      <circle cx="782" cy="49" r="0.9" opacity=".3"/>
+      <circle cx="992" cy="106" r="0.6" opacity=".3"/>
+      <circle cx="467" cy="29" r="1.3" opacity=".7"/>
+      <circle cx="833" cy="208" r="0.6" opacity=".5"/>
+      <circle cx="834" cy="319" r="0.9" opacity=".6"/>
+      <circle cx="684" cy="121" r="0.9" opacity=".6"/>
+      <circle cx="671" cy="191" r="0.9" opacity=".7"/>
+      <circle cx="1032" cy="116" r="0.9" opacity=".3"/>
+      <circle cx="949" cy="184" r="0.6" opacity=".8"/>
+      <circle cx="158" cy="335" r="0.9" opacity=".5"/>
+      <circle cx="616" cy="292" r="0.9" opacity=".7"/>
+      <circle cx="1027" cy="113" r="0.6" opacity=".2"/>
+      <circle cx="825" cy="150" r="0.6" opacity=".7"/>
+      <circle cx="732" cy="122" r="0.9" opacity=".4"/>
+      <circle cx="729" cy="142" r="0.6" opacity=".2"/>
+      <circle cx="969" cy="228" r="0.9" opacity=".7"/>
+      <circle cx="630" cy="26" r="0.9" opacity=".3"/>
+      <circle cx="669" cy="163" r="0.9" opacity=".6"/>
+      <circle cx="971" cy="14" r="1.3" opacity=".8"/>
+      <circle cx="681" cy="261" r="1.3" opacity=".3"/>
+      <circle cx="974" cy="34" r="0.9" opacity=".5"/>
+      <circle cx="949" cy="83" r="0.9" opacity=".2"/>
+      <circle cx="997" cy="263" r="0.6" opacity=".5"/>
+      <circle cx="167" cy="319" r="0.9" opacity=".4"/>
+      <circle cx="910" cy="291" r="0.9" opacity=".3"/>
+      <circle cx="751" cy="131" r="0.9" opacity=".2"/>
+      <circle cx="888" cy="256" r="0.6" opacity=".7"/>
+      <circle cx="898" cy="109" r="0.6" opacity=".3"/>
+      <circle cx="593" cy="29" r="0.9" opacity=".4"/>
+      <circle cx="998" cy="145" r="1.3" opacity=".6"/>
+      <circle cx="702" cy="167" r="1.3" opacity=".2"/>
+      <circle cx="281" cy="318" r="1.3" opacity=".8"/>
+      <circle cx="103" cy="18" r="0.9" opacity=".5"/>
+      <circle cx="809" cy="127" r="1.3" opacity=".4"/>
+      <circle cx="920" cy="13" r="1.3" opacity=".2"/>
+      <circle cx="997" cy="55" r="0.9" opacity=".5"/>
+      <circle cx="863" cy="285" r="1.3" opacity=".4"/>
+      <circle cx="478" cy="332" r="0.9" opacity=".7"/>
+      <circle cx="991" cy="207" r="0.9" opacity=".4"/>
+      <circle cx="698" cy="128" r="1.3" opacity=".7"/>
+    </g>
+    <g transform="translate(808 162)" fill="none" stroke="#32dbfc">
+      <circle r="137" stroke-opacity=".23"/>
+      <circle r="153" stroke-dasharray="1 7" stroke-width="6" opacity=".42"/>
+      <circle r="146" stroke-dasharray="84 12 20 180 63 90 7 3" stroke-width="2" opacity=".75">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="118" stroke-dasharray="4 10" opacity=".46"/>
+      <path d="M-197 0h42m310 0h46M0 -162v49M-105 -79v-20h20m170 0h20v20M-105 63v20h20m170 0h20v-20" stroke-width="2" opacity=".68"/>
+      <path d="M-170 -5v10M170 -5v10M-6 -128H6" stroke-width="2"/>
+    </g>
+    <!-- Isometric board and projection -->
+    <path d="M560 269L808 193 1056 269 808 345Z" fill="#041528" stroke="#12bacc"/>
+    <path d="M560 269L808 345 1056 269v8L808 353 560 277Z" fill="#09658d"/>
+    <rect width="8" height="8" transform="matrix(31 9.5 -31 9.5 808 193)" fill="url(#squares)"/>
+    <path d="M698 42H918L898 269H718Z" fill="url(#beam)"/>
+    <ellipse cx="808" cy="269" rx="102" ry="21" fill="#00edff" opacity=".34" filter="url(#glow)"/>
+    <g fill="none" stroke="#53faff">
+      <ellipse cx="808" cy="269" rx="108" ry="25" stroke-dasharray="75 6 9 8" opacity=".7"/>
+      <ellipse cx="808" cy="269" rx="89" ry="18" stroke-width="1.8"/>
+      <ellipse cx="808" cy="269" rx="65" ry="10" opacity=".5"/>
+    </g>
+    <!-- Faceted knight -->
+    <g transform="translate(808 144)">
+      <animateTransform attributeName="transform" type="translate" values="808 144;808 136;808 144" keySplines=".45 0 .55 1;.45 0 .55 1" calcMode="spline" dur="5s" repeatCount="indefinite"/>
+      <use xlink:href="#knight" stroke="#10ebff" stroke-width="6" filter="url(#glow)" opacity=".68"/>
+      <use xlink:href="#knight" fill="url(#glass)"/>
+      <g stroke="#73faff" stroke-width="1" stroke-linejoin="round">
+        <path d="M-24 -86L-25 -62 -6 -71Z" fill="#beffff"/>
+        <path d="M-47 -35L-25 -62 -41 -54Z" fill="#78feff"/>
+        <path d="M-25 -62L9 -76 39 -64 5 -52Z" fill="#36dceb"/>
+        <path d="M-47 -35L-25 -62 5 -52 -23 -19Z" fill="#1ba6c6"/>
+        <path d="M-82 3L-47 -35 -23 -19 -62 2Z" fill="#59eff9"/>
+        <path d="M-62 2L-23 -19 -46 16 -62 26Z" fill="#0c88b4"/>
+        <path d="M-82 3L-62 2 -62 26 -79 17Z" fill="#149cb9"/>
+        <path d="M-46 16L-23 -19 5 -52 -11 8 -29 18Z" fill="#064879"/>
+        <path d="M5 -52L39 -64 66 -34 43 -30Z" fill="#199cc3"/>
+        <path d="M43 -30L66 -34 79 4 58 17Z" fill="#096291"/>
+        <path d="M58 17L79 4 79 42 70 66Z" fill="#084779"/>
+        <path d="M5 -52L43 -30 22 10 -11 8Z" fill="#1198b9"/>
+        <path d="M-11 8L22 10 -23 31Z" fill="#45e0ed"/>
+        <path d="M-23 31L22 10 -45 53 -56 77Z" fill="#0d8db9"/>
+        <path d="M22 10L43 -30 58 17 70 66Z" fill="#08426a"/>
+        <path d="M22 10L70 66 74 77 31 77Z" fill="#0b5f88"/>
+        <path d="M-56 77L22 10 31 77Z" fill="#063b68"/>
+        <path d="M-45 53L22 10 -56 77Z" fill="#15b4cf"/>
+      </g>
+      <use xlink:href="#knight" stroke="#acffff" stroke-width="2.3" fill="none" stroke-linejoin="round"/>
+      <path d="M-42 -37L-18 -46 -31 -30Z" fill="#04213b"/>
+      <path d="M-38 -37L-23 -42 -31 -34Z" fill="white"/>
+      <path d="M-74 9l8 -3 -5 8Z" fill="#062442"/>
+      <path d="M-57 78H74L84 92H-67Z" fill="url(#glass)" stroke="#86ffff" stroke-width="2"/>
+      <path d="M-67 92H84v6H-67Z" fill="#042d4c" stroke="#2bd8ee" stroke-width="1.5"/>
+      <path d="M-56 82H73" stroke="#99ffff" stroke-width="2"/>
+    </g>
+    <g fill="#cafcff">
+      <path d="M641 86h10m-5 -5v10M954 222h10m-5 -5v10M962 62h10m-5 -5v10" stroke="#6ef6ff" stroke-width="2"/>
+      <circle cx="685" cy="70" r="3"/><circle cx="940" cy="201" r="2.6"/>
+    </g>
+    <!-- Terminal prompt, name and typewriter. Static viewers see the first line. -->
+    <g font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19">
+      <path d="M52 46l10 9 -10 9m15 0h13" stroke="#42fcf2" stroke-width="3.6" fill="none"/>
+      <text x="96" y="62" fill="#53e7ef">sabnish776<tspan fill="#83a3bc">@github</tspan><tspan fill="#83a3bc">:~$ </tspan><tspan fill="#e8f9ff">whoami</tspan></text>
+    </g>
+    <g font-family="Arial, 'Liberation Sans', sans-serif" font-weight="700" font-size="82" letter-spacing="-3">
+      <text x="46" y="151" fill="#f1faff">Sabnish</text>
+      <text x="46" y="235" fill="url(#ice)" textLength="511" lengthAdjust="spacingAndGlyphs">Seetharaman</text>
+    </g>
+    <g transform="translate(52 293)" font-size="24" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" fill="#d4e9fa">
+      <path d="M0 -16l9 8 -9 8" stroke="#4ffbff" stroke-width="3" fill="none"/>
+      <g transform="translate(25 0)" visibility="visible">
+        <animate attributeName="visibility" dur="15s" repeatCount="indefinite" calcMode="discrete" values="visible;hidden;hidden" keyTimes="0;0.333333;0.666667"/>
+        <clipPath id="line0"><rect y="-30" width="319.0" height="40"><animate attributeName="width" dur="5s" begin="0s;typing0.end+10s" id="typing0" calcMode="discrete" keyTimes="0.00000;0.01318;0.02636;0.03955;0.05273;0.06591;0.07909;0.09227;0.10545;0.11864;0.13182;0.14500;0.15818;0.17136;0.18455;0.19773;0.21091;0.22409;0.23727;0.25045;0.26364;0.27682;0.29000;0.84000;0.84591;0.85182;0.85773;0.86364;0.86955;0.87545;0.88136;0.88727;0.89318;0.89909;0.90500;0.91091;0.91682;0.92273;0.92864;0.93455;0.94045;0.94636;0.95227;0.95818;0.96409;0.97000;1.00000" values="0.0;14.5;29.0;43.5;58.0;72.5;87.0;101.5;116.0;130.5;145.0;159.5;174.0;188.5;203.0;217.5;232.0;246.5;261.0;275.5;290.0;304.5;319.0;319.0;304.5;290.0;275.5;261.0;246.5;232.0;217.5;203.0;188.5;174.0;159.5;145.0;130.5;116.0;101.5;87.0;72.5;58.0;43.5;29.0;14.5;0.0;0"/></rect></clipPath>
+        <text clip-path="url(#line0)" textLength="319.0" lengthAdjust="spacingAndGlyphs">Full-stack development</text>
+        <rect x="319.0" y="-20" width="12" height="24" fill="#4efdf5"><animate attributeName="x" dur="5s" begin="typing0.begin" calcMode="discrete" keyTimes="0.00000;0.01318;0.02636;0.03955;0.05273;0.06591;0.07909;0.09227;0.10545;0.11864;0.13182;0.14500;0.15818;0.17136;0.18455;0.19773;0.21091;0.22409;0.23727;0.25045;0.26364;0.27682;0.29000;0.84000;0.84591;0.85182;0.85773;0.86364;0.86955;0.87545;0.88136;0.88727;0.89318;0.89909;0.90500;0.91091;0.91682;0.92273;0.92864;0.93455;0.94045;0.94636;0.95227;0.95818;0.96409;0.97000;1.00000" values="0.0;14.5;29.0;43.5;58.0;72.5;87.0;101.5;116.0;130.5;145.0;159.5;174.0;188.5;203.0;217.5;232.0;246.5;261.0;275.5;290.0;304.5;319.0;319.0;304.5;290.0;275.5;261.0;246.5;232.0;217.5;203.0;188.5;174.0;159.5;145.0;130.5;116.0;101.5;87.0;72.5;58.0;43.5;29.0;14.5;0.0;0"/><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
+      </g>
+      <g transform="translate(25 0)" visibility="hidden">
+        <animate attributeName="visibility" dur="15s" repeatCount="indefinite" calcMode="discrete" values="hidden;visible;hidden" keyTimes="0;0.333333;0.666667"/>
+        <clipPath id="line1"><rect y="-30" width="217.5" height="40"><animate attributeName="width" dur="5s" begin="5s;typing1.end+10s" id="typing1" calcMode="discrete" keyTimes="0.00000;0.01933;0.03867;0.05800;0.07733;0.09667;0.11600;0.13533;0.15467;0.17400;0.19333;0.21267;0.23200;0.25133;0.27067;0.29000;0.84000;0.84867;0.85733;0.86600;0.87467;0.88333;0.89200;0.90067;0.90933;0.91800;0.92667;0.93533;0.94400;0.95267;0.96133;0.97000;1.00000" values="0.0;14.5;29.0;43.5;58.0;72.5;87.0;101.5;116.0;130.5;145.0;159.5;174.0;188.5;203.0;217.5;217.5;203.0;188.5;174.0;159.5;145.0;130.5;116.0;101.5;87.0;72.5;58.0;43.5;29.0;14.5;0.0;0"/></rect></clipPath>
+        <text clip-path="url(#line1)" textLength="217.5" lengthAdjust="spacingAndGlyphs">Computer vision</text>
+        <rect x="217.5" y="-20" width="12" height="24" fill="#4efdf5"><animate attributeName="x" dur="5s" begin="typing1.begin" calcMode="discrete" keyTimes="0.00000;0.01933;0.03867;0.05800;0.07733;0.09667;0.11600;0.13533;0.15467;0.17400;0.19333;0.21267;0.23200;0.25133;0.27067;0.29000;0.84000;0.84867;0.85733;0.86600;0.87467;0.88333;0.89200;0.90067;0.90933;0.91800;0.92667;0.93533;0.94400;0.95267;0.96133;0.97000;1.00000" values="0.0;14.5;29.0;43.5;58.0;72.5;87.0;101.5;116.0;130.5;145.0;159.5;174.0;188.5;203.0;217.5;217.5;203.0;188.5;174.0;159.5;145.0;130.5;116.0;101.5;87.0;72.5;58.0;43.5;29.0;14.5;0.0;0"/><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
+      </g>
+      <g transform="translate(25 0)" visibility="hidden">
+        <animate attributeName="visibility" dur="15s" repeatCount="indefinite" calcMode="discrete" values="hidden;hidden;visible" keyTimes="0;0.333333;0.666667"/>
+        <clipPath id="line2"><rect y="-30" width="304.5" height="40"><animate attributeName="width" dur="5s" begin="10s;typing2.end+10s" id="typing2" calcMode="discrete" keyTimes="0.00000;0.01381;0.02762;0.04143;0.05524;0.06905;0.08286;0.09667;0.11048;0.12429;0.13810;0.15190;0.16571;0.17952;0.19333;0.20714;0.22095;0.23476;0.24857;0.26238;0.27619;0.29000;0.84000;0.84619;0.85238;0.85857;0.86476;0.87095;0.87714;0.88333;0.88952;0.89571;0.90190;0.90810;0.91429;0.92048;0.92667;0.93286;0.93905;0.94524;0.95143;0.95762;0.96381;0.97000;1.00000" values="0.0;14.5;29.0;43.5;58.0;72.5;87.0;101.5;116.0;130.5;145.0;159.5;174.0;188.5;203.0;217.5;232.0;246.5;261.0;275.5;290.0;304.5;304.5;290.0;275.5;261.0;246.5;232.0;217.5;203.0;188.5;174.0;159.5;145.0;130.5;116.0;101.5;87.0;72.5;58.0;43.5;29.0;14.5;0.0;0"/></rect></clipPath>
+        <text clip-path="url(#line2)" textLength="304.5" lengthAdjust="spacingAndGlyphs">Database benchmarking</text>
+        <rect x="304.5" y="-20" width="12" height="24" fill="#4efdf5"><animate attributeName="x" dur="5s" begin="typing2.begin" calcMode="discrete" keyTimes="0.00000;0.01381;0.02762;0.04143;0.05524;0.06905;0.08286;0.09667;0.11048;0.12429;0.13810;0.15190;0.16571;0.17952;0.19333;0.20714;0.22095;0.23476;0.24857;0.26238;0.27619;0.29000;0.84000;0.84619;0.85238;0.85857;0.86476;0.87095;0.87714;0.88333;0.88952;0.89571;0.90190;0.90810;0.91429;0.92048;0.92667;0.93286;0.93905;0.94524;0.95143;0.95762;0.96381;0.97000;1.00000" values="0.0;14.5;29.0;43.5;58.0;72.5;87.0;101.5;116.0;130.5;145.0;159.5;174.0;188.5;203.0;217.5;232.0;246.5;261.0;275.5;290.0;304.5;304.5;290.0;275.5;261.0;246.5;232.0;217.5;203.0;188.5;174.0;159.5;145.0;130.5;116.0;101.5;87.0;72.5;58.0;43.5;29.0;14.5;0.0;0"/><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1038" height="346" rx="20" stroke="url(#edge)" stroke-width="2" fill="none"/>
+</svg>

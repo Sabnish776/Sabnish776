@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="terminal">
+  <title>terminal</title>
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="#092332" stroke="#168396" stroke-width="1.5"/>
+  <path d="M9 11l5 5 -5 5m8 0h6" fill="none" stroke="#5cf4fb" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>

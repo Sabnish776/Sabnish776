@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="84" viewBox="0 0 1040 84" role="img" aria-label="Sabnish776 · End of session">
+  <defs>
+    <linearGradient id="trace"><stop stop-color="#194261"/><stop offset=".5" stop-color="#39ecf7"/><stop offset="1" stop-color="#194261"/></linearGradient>
+    <pattern id="board" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0h12v12H0zM12 12h12v12H12z" fill="#15607a"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1038" height="82" rx="16" fill="#071221" stroke="#193d54" stroke-width="2"/>
+  <g fill="none" stroke="url(#trace)" stroke-width="2">
+    <path d="M20 34h270l16 16h74M660 50h74l16 -16h270"/>
+    <path d="M20 44h266l16 16h54M684 60h54l16 -16h266" opacity=".5"/>
+  </g>
+  <path fill="url(#board)" d="M36 24h96v36H36zM908 24h96v36h-96z"/>
+  <g fill="#59eaf1"><circle cx="380" cy="50" r="3"/><circle cx="660" cy="50" r="3"/></g>
+  <text x="520" y="50" fill="#bdebf7" font-family="ui-monospace, Consolas, monospace" font-size="21" text-anchor="middle"><tspan fill="#53f5ee">sabnish776</tspan> $ exit</text>
+</svg>

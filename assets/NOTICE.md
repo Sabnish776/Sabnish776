@@ -1,0 +1,1 @@
+The technology and social logo paths come from [Simple Icons 11.15.0](https://github.com/simple-icons/simple-icons/tree/11.15.0/icons), distributed under [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/11.15.0/LICENSE.md). The Java tile uses the OpenJDK icon. Product names and trademarks belong to their respective owners.
