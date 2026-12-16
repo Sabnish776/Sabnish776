@@ -10,13 +10,26 @@
 
 ```console
 $ cat about.md
-I build browser tools for
-servers and databases. I also
-use computer vision to read
-chess positions from photos.
+I'm Sabnish, a full-stack
+developer working with Java,
+TypeScript and Python.
+
+I like questions I can answer
+with code. How does the same
+query perform across six
+databases? Can I analyse a
+chess position from a photo?
 ```
 
 ## <img src="./assets/icons/projects.svg" width="26" alt=""> Featured projects
+
+<a href="https://github.com/Sabnish776/CyberOps"><img align="right" src="./assets/projects/terminal.svg" width="22%" alt="CyberOps"></a>
+
+### [CyberOps](https://github.com/Sabnish776/CyberOps)
+
+Manage SSH sessions, SFTP transfers and server monitoring in one browser tab. The React interface connects xterm.js to a Spring Boot backend over WebSockets.
+
+`TypeScript` · `React` · `Spring Boot` · [Code](https://github.com/Sabnish776/CyberOps/blob/main/frontend/src/components/terminal/TerminalView.tsx)
 
 <a href="https://github.com/Sabnish776/Chess-Vision"><img align="right" src="./assets/projects/vision.svg" width="22%" alt="Chess-Vision"></a>
 
@@ -33,14 +46,6 @@ Chess-Vision detects pieces with YOLOv8 and uses the four corners of the board t
 Compare the same workload across six database engines. Supply a schema and CSV files to measure import times, query latency and disk usage.
 
 `Java` · `Spring Boot` · `React` · [Code](https://github.com/Sabnish776/Database-Analyser/blob/main/backend/src/main/java/com/dbanalyser/service/BenchmarkService.java)
-
-<a href="https://github.com/Sabnish776/CyberOps"><img align="right" src="./assets/projects/terminal.svg" width="22%" alt="CyberOps"></a>
-
-### [CyberOps](https://github.com/Sabnish776/CyberOps)
-
-Manage SSH sessions, SFTP transfers and server monitoring in one browser tab. The React interface connects xterm.js to a Spring Boot backend over WebSockets.
-
-`TypeScript` · `React` · `Spring Boot` · [Code](https://github.com/Sabnish776/CyberOps/blob/main/frontend/src/components/terminal/TerminalView.tsx)
 
 [Browse all public repositories →](https://github.com/Sabnish776?tab=repositories)
 
