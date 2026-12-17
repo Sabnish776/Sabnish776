@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="219" viewBox="0 0 1040 219" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
-<title id="title">Animated contribution snake</title><desc id="desc">Following days with contributions, 14 Dec 2025 – 16 Dec 2026.</desc>
+<title id="title">Animated contribution snake</title><desc id="desc">Following days with contributions, 14 Dec 2025 – 17 Dec 2026.</desc>
 <rect x="1" y="1" width="1038" height="217" rx="18" fill="#071221" stroke="#193d54" stroke-width="2"/>
 <text x="38" y="44" text-anchor="start" font-size="22" font-weight="700" fill="#58f5f5">Contribution snake</text>
 <text x="846" y="42" text-anchor="end" font-size="16" font-weight="400" fill="#a4bfd6">Less</text>
@@ -430,7 +430,8 @@
 <rect x="981" y="87" width="14" height="14" rx="3" fill="#1086a9"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.89833;0.89933;.97;1" calcMode="linear" dur="20.86s" repeatCount="indefinite"/></rect>
 <rect x="981" y="105" width="14" height="14" rx="3" fill="#173049"/>
 <rect x="981" y="123" width="14" height="14" rx="3" fill="#173049"/>
-<rect x="981" y="123" width="14" height="14" rx="3" fill="#1086a9"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.91175;0.91275;.97;1" calcMode="linear" dur="20.86s" repeatCount="indefinite"/></rect>
+<rect x="981" y="123" width="14" height="14" rx="3" fill="#10b8d3"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.91175;0.91275;.97;1" calcMode="linear" dur="20.86s" repeatCount="indefinite"/></rect>
+<rect x="981" y="141" width="14" height="14" rx="3" fill="#173049"/>
 <defs><path id="route" d="M16,130 70,130 70,94 88,94 106,94 106,148 124,148 142,148 142,166 160,166 160,184 178,184 178,148 178,130 178,76 196,76 196,112 196,148 286,148 286,166 286,184 304,184 304,76 322,76 322,94 322,148 322,184 340,184 340,130 358,130 376,130 376,112 376,94 376,76 394,76 394,130 412,130 412,148 430,148 520,148 520,130 520,112 538,112 538,130 538,148 538,166 556,166 556,148 556,112 556,94 574,94 574,112 646,112 646,166 664,166 700,166 700,184 718,184 718,94 736,94 736,112 736,130 736,148 754,148 754,94 754,76 772,76 772,112 772,130 790,130 808,130 808,112 844,112 844,166 862,166 916,166 916,94 934,94 934,76 970,76 970,94 988,94 988,130 1222,130"/></defs>
 <g visibility="hidden"><set attributeName="visibility" to="visible" begin="1.26s"/><animateMotion begin="1.26s" dur="20.86s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-4.9" y="-4.9" width="9.8" height="9.8" rx="4" fill="#58f5f5" opacity="0.23"/>
 </g>

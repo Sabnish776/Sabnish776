@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="355" viewBox="0 0 1040 355" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
-<title id="title">3D contribution calendar</title><desc id="desc">One column per day. Taller columns show more contributions. 14 Dec 2025 – 16 Dec 2026.</desc>
+<title id="title">3D contribution calendar</title><desc id="desc">One column per day. Taller columns show more contributions. 14 Dec 2025 – 17 Dec 2026.</desc>
 <rect x="1" y="1" width="1038" height="353" rx="18" fill="#071221" stroke="#193d54" stroke-width="2"/>
 <text x="38" y="44" text-anchor="start" font-size="22" font-weight="700" fill="#58f5f5">Contribution calendar</text>
-<text x="1001" y="44" text-anchor="end" font-size="17" font-weight="400" fill="#a4bfd6">14 Dec 2025 – 16 Dec 2026</text>
+<text x="1001" y="44" text-anchor="end" font-size="17" font-weight="400" fill="#a4bfd6">14 Dec 2025 – 17 Dec 2026</text>
 <g transform="translate(985.96 136)" fill="#173049">
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
 <g transform="translate(969.92 138)" fill="#173049">
@@ -81,10 +81,10 @@
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
 <g transform="translate(875.77 166)" fill="#173049">
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
-<g transform="translate(940.96 137)" fill="#1086a9">
-<path d="M-13 9l14 -2v29l-14 2Z" fill-opacity=".76"/>
-<path d="M1 7l13 -9v29l-13 9Z" fill-opacity=".42"/>
-<path d="M1 7v29" stroke="#1086a9" stroke-opacity=".9"/>
+<g transform="translate(940.96 129)" fill="#10b8d3">
+<path d="M-13 9l14 -2v37l-14 2Z" fill-opacity=".76"/>
+<path d="M1 7l13 -9v37l-13 9Z" fill-opacity=".42"/>
+<path d="M1 7v37" stroke="#10b8d3" stroke-opacity=".9"/>
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
 <g transform="translate(729.36 168)" fill="#173049">
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
@@ -137,6 +137,8 @@
 <path d="M1 7v17" stroke="#1086a9" stroke-opacity=".9"/>
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
 <g transform="translate(860.77 176)" fill="#173049">
+<path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
+<g transform="translate(925.96 176)" fill="#173049">
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
 <g transform="translate(649.17 178)" fill="#173049">
 <path d="M0 0l14 -2 -13 9 -14 2Z"/></g>
