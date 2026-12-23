@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="219" viewBox="0 0 1040 219" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
-<title id="title">Animated contribution snake</title><desc id="desc">Following days with contributions, 21 Dec 2025 – 22 Dec 2026.</desc>
+<title id="title">Animated contribution snake</title><desc id="desc">Following days with contributions, 21 Dec 2025 – 23 Dec 2026.</desc>
 <rect x="1" y="1" width="1038" height="217" rx="18" fill="#071221" stroke="#193d54" stroke-width="2"/>
 <text x="38" y="44" text-anchor="start" font-size="22" font-weight="700" fill="#58f5f5">Contribution snake</text>
 <text x="846" y="42" text-anchor="end" font-size="16" font-weight="400" fill="#a4bfd6">Less</text>
@@ -362,6 +362,7 @@
 <rect x="819" y="69" width="14" height="14" rx="3" fill="#173049"/>
 <rect x="819" y="87" width="14" height="14" rx="3" fill="#173049"/>
 <rect x="819" y="105" width="14" height="14" rx="3" fill="#173049"/>
+<rect x="819" y="105" width="14" height="14" rx="3" fill="#1086a9"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.77752;0.77852;.97;1" calcMode="linear" dur="20.86s" repeatCount="indefinite"/></rect>
 <rect x="819" y="123" width="14" height="14" rx="3" fill="#173049"/>
 <rect x="819" y="141" width="14" height="14" rx="3" fill="#173049"/>
 <rect x="819" y="159" width="14" height="14" rx="3" fill="#173049"/>
@@ -430,7 +431,9 @@
 <rect x="981" y="69" width="14" height="14" rx="3" fill="#173049"/>
 <rect x="981" y="87" width="14" height="14" rx="3" fill="#173049"/>
 <rect x="981" y="105" width="14" height="14" rx="3" fill="#173049"/>
-<defs><path id="route" d="M16,130 52,130 52,94 70,94 88,94 88,148 106,148 124,148 124,166 142,166 142,184 160,184 160,148 160,130 160,76 178,76 178,112 178,148 268,148 268,166 268,184 286,184 286,76 304,76 304,94 304,148 304,184 322,184 322,130 340,130 358,130 358,112 358,94 358,76 376,76 376,130 394,130 394,148 412,148 502,148 502,130 502,112 520,112 520,130 520,148 520,166 538,166 538,148 538,112 538,94 556,94 556,112 628,112 628,166 646,166 682,166 682,184 700,184 700,94 718,94 718,112 718,130 718,148 736,148 736,94 736,76 754,76 754,112 754,130 772,130 790,130 790,112 826,112 826,166 844,166 898,166 898,94 916,94 916,76 952,76 952,94 970,94 970,130 1222,130"/></defs>
+<rect x="981" y="123" width="14" height="14" rx="3" fill="#173049"/>
+<rect x="981" y="123" width="14" height="14" rx="3" fill="#1086a9"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.91175;0.91275;.97;1" calcMode="linear" dur="20.86s" repeatCount="indefinite"/></rect>
+<defs><path id="route" d="M16,130 52,130 52,94 70,94 88,94 88,148 106,148 124,148 124,166 142,166 142,184 160,184 160,148 160,130 160,76 178,76 178,112 178,148 268,148 268,166 268,184 286,184 286,76 304,76 304,94 304,148 304,184 322,184 322,130 340,130 358,130 358,112 358,94 358,76 376,76 376,130 394,130 394,148 412,148 502,148 502,130 502,112 520,112 520,130 520,148 520,166 538,166 538,148 538,112 538,94 556,94 556,112 628,112 628,166 646,166 682,166 682,184 700,184 700,94 718,94 718,112 718,130 718,148 736,148 736,94 736,76 754,76 754,112 754,130 772,130 790,130 790,112 826,112 844,112 844,166 898,166 898,94 916,94 916,76 952,76 952,94 970,94 970,130 988,130 1222,130"/></defs>
 <g visibility="hidden"><set attributeName="visibility" to="visible" begin="1.26s"/><animateMotion begin="1.26s" dur="20.86s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-4.9" y="-4.9" width="9.8" height="9.8" rx="4" fill="#58f5f5" opacity="0.23"/>
 </g>
 <g visibility="hidden"><set attributeName="visibility" to="visible" begin="1.12s"/><animateMotion begin="1.12s" dur="20.86s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-5.3" y="-5.3" width="10.6" height="10.6" rx="4" fill="#58f5f5" opacity="0.32"/>
