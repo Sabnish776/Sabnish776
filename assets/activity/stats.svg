@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="355" viewBox="0 0 1040 355" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
-<title id="title">GitHub activity</title><desc id="desc">17 public repositories. 217 contributions on 56 days, 21 Dec 2025 – 24 Dec 2026.</desc>
+<title id="title">GitHub activity</title><desc id="desc">17 public repositories. 217 contributions on 56 days, 21 Dec 2025 – 25 Dec 2026.</desc>
 <rect x="1" y="1" width="1038" height="353" rx="18" fill="#071221" stroke="#193d54" stroke-width="2"/>
 <text x="42" y="66" text-anchor="start" font-size="44" font-weight="700" fill="#e8f5ff">17</text>
 <text x="42" y="96" text-anchor="start" font-size="20" font-weight="400" fill="#a4bfd6">Public repositories</text>
@@ -9,7 +9,7 @@
 <text x="704" y="96" text-anchor="start" font-size="20" font-weight="400" fill="#a4bfd6">Active days</text>
 <path d="M335 30v70M664 30v70M40 123H1000" stroke="#224057" stroke-width="2"/>
 <text x="42" y="162" text-anchor="start" font-size="22" font-weight="700" fill="#58f5f5">Weekly contributions</text>
-<text x="1000" y="162" text-anchor="end" font-size="17" font-weight="400" fill="#a4bfd6">21 Dec 2025 – 24 Dec 2026</text>
+<text x="1000" y="162" text-anchor="end" font-size="17" font-weight="400" fill="#a4bfd6">21 Dec 2025 – 25 Dec 2026</text>
 <defs><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#6bfaf0"/><stop offset="1" stop-color="#008bc8"/></linearGradient></defs>
 <text x="55" y="308.0" text-anchor="end" font-size="15" font-weight="400" fill="#a4bfd6">0</text>
 <path d="M70 303.0H1000" stroke="#1b374e"/>
