@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="140" viewBox="0 0 224 140" role="img" aria-label="Secure File Vault AES encrypted storage">
+  <title>Secure File Vault AES encrypted storage</title>
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="10" height="10"><circle cx="5" cy="5" r=".9" fill="#1e543e"/></pattern>
+    <linearGradient id="mint" x2=".85" y2="1"><stop stop-color="#a7f3d0"/><stop offset=".55" stop-color="#34d399"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <linearGradient id="shade" x2="1" y2="0"><stop stop-color="#064e3b"/><stop offset=".5" stop-color="#0d7a55"/><stop offset="1" stop-color="#04261b"/></linearGradient>
+    <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#6ee7b7"/><stop offset="1" stop-color="#047857"/></linearGradient>
+
+  </defs>
+  <rect x="1" y="1" width="222" height="138" rx="14" fill="#05120d" stroke="#1b543c" stroke-width="2"/>
+  <rect x="4" y="4" width="216" height="132" rx="12" fill="url(#dots)"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Layered encrypted file cards behind shield -->
+    <g fill="#07241a" stroke="#1e7551" stroke-width="1.6">
+      <rect x="118" y="30" width="62" height="76" rx="7" transform="rotate(6 149 68)"/>
+      <rect x="44" y="30" width="62" height="76" rx="7" transform="rotate(-6 75 68)"/>
+    </g>
+    <g stroke="#298a63" stroke-width="2.2">
+      <path d="M56 54h26M56 64h34M56 74h22"/>
+      <path d="M144 54h26M140 64h30M146 74h22"/>
+    </g>
+    <!-- Central cryptographic shield -->
+    <path d="M112 20L154 35v36c0 27-19 42-42 52-23-10-42-25-42-52V35Z" fill="#062117" stroke="url(#mint)" stroke-width="2.6"/>
+    <path d="M112 29L145 41v29c0 21-14 33-33 42-19-9-33-21-33-42V41Z" fill="url(#shade)" opacity=".55" stroke="#1f7a54" stroke-width="1.2"/>
+    <!-- Padlock inside shield -->
+    <path d="M99 66v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#a7f3d0" stroke-width="4"/>
+    <rect x="92" y="65" width="40" height="29" rx="6" fill="url(#mint)" stroke="#031a12" stroke-width="2"/>
+    <circle cx="112" cy="77" r="4" fill="#052116" stroke="none"/>
+    <path d="M112 80v6" stroke="#052116" stroke-width="3.2"/>
+    <!-- Cipher signal nodes -->
+    <g fill="#6ee7b7" stroke="none">
+      <circle cx="30" cy="40" r="2.6"/><circle cx="28" cy="96" r="2.2"/>
+      <circle cx="196" cy="42" r="2.4"/><circle cx="194" cy="98" r="2.8"/>
+    </g>
+    <path d="M30 40h18M174 98h20" stroke="#1f7a54" stroke-width="1.5" stroke-dasharray="3 4"/>
+  </g>
+</svg>

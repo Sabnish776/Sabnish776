@@ -1,25 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="216" height="132" viewBox="0 0 216 132" role="img" aria-label="Web terminal connected to servers">
-  <title>Web terminal connected to servers</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="140" viewBox="0 0 224 140" role="img" aria-label="CyberOps terminal and encrypted SSH tunnel matrix">
+  <title>CyberOps terminal and encrypted SSH tunnel matrix</title>
   <defs>
-    <pattern id="dots" patternUnits="userSpaceOnUse" width="10" height="10"><circle cx="5" cy="5" r=".9" fill="#29556a"/></pattern>
-    <linearGradient id="cyan" x2=".85" y2="1"><stop stop-color="#98fffd"/><stop offset="1" stop-color="#009edd"/></linearGradient>
-    <linearGradient id="shade" x2="1" y2="0"><stop stop-color="#124d73"/><stop offset=".5" stop-color="#117d9a"/><stop offset="1" stop-color="#072845"/></linearGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="10" height="10"><circle cx="5" cy="5" r=".9" fill="#1e543e"/></pattern>
+    <linearGradient id="mint" x2=".85" y2="1"><stop stop-color="#a7f3d0"/><stop offset=".55" stop-color="#34d399"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <linearGradient id="shade" x2="1" y2="0"><stop stop-color="#064e3b"/><stop offset=".5" stop-color="#0d7a55"/><stop offset="1" stop-color="#04261b"/></linearGradient>
+    <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#6ee7b7"/><stop offset="1" stop-color="#047857"/></linearGradient>
+
   </defs>
-  <rect x="1" y="1" width="214" height="130" rx="13" fill="#071322" stroke="#234a65" stroke-width="2"/>
-  <rect x="4" y="4" width="208" height="124" rx="12" fill="url(#dots)"/>
+  <rect x="1" y="1" width="222" height="138" rx="14" fill="#05120d" stroke="#1b543c" stroke-width="2"/>
+  <rect x="4" y="4" width="216" height="132" rx="12" fill="url(#dots)"/>
   <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M121 67h29V34h24m-24 33h24m-24 0v32h24" fill="none" stroke="#53eff4" stroke-width="2"/>
-    <g fill="url(#shade)" stroke="#58e1f5" stroke-width="1.6">
-      <rect x="168" y="23" width="34" height="21" rx="4"/>
-      <rect x="168" y="56" width="34" height="21" rx="4"/>
-      <rect x="168" y="89" width="34" height="21" rx="4"/>
-      <rect x="18" y="25" width="112" height="83" rx="7" fill="#071c31"/>
+    <!-- Encrypted tunnel routing lines -->
+    <path d="M126 70h26V34h18m-18 36h18m-18 0v36h18" fill="none" stroke="#34d399" stroke-width="2"/>
+    <path d="M138 70h10" stroke="#a7f3d0" stroke-width="2"/>
+    <!-- Remote tunnel nodes (MySQL / HTTP / Redis) -->
+    <g fill="url(#shade)" stroke="#34d399" stroke-width="1.5">
+      <rect x="168" y="22" width="38" height="24" rx="5"/>
+      <rect x="168" y="58" width="38" height="24" rx="5"/>
+      <rect x="168" y="94" width="38" height="24" rx="5"/>
+      <!-- Main terminal window -->
+      <rect x="18" y="24" width="110" height="92" rx="8" fill="#061912"/>
     </g>
-    <path d="M19 42H129" stroke="#287199" stroke-width="2"/>
-    <path d="M29 34h.1M37 34h.1M45 34h.1M176 34h.1M176 67h.1M176 100h.1" stroke="#8affec" stroke-width="4"/>
-    <path d="M184 34h10m-10 33h10m-10 33h10" stroke="#96e4ff" stroke-width="2"/>
-    <path d="M35 58l10 9 -10 9m18 0h12" stroke="#70fef7" stroke-width="4" fill="none"/>
-    <path d="M35 91h18m7 0h32m7 0h10" stroke="#3697c4" stroke-width="3"/>
-    <circle cx="150" cy="67" r="4" fill="#a3fffc"/>
+    <path d="M19 42H127" stroke="#1f6b4b" stroke-width="1.8"/>
+    <path d="M29 33h.1M37 33h.1M45 33h.1" stroke="#6ee7b7" stroke-width="4"/>
+    <path d="M176 34h.1M176 70h.1M176 106h.1" stroke="#a7f3d0" stroke-width="3.8"/>
+    <path d="M185 34h13m-13 36h13m-13 36h13" stroke="#6ee7b7" stroke-width="2"/>
+    <path d="M35 61l10 9 -10 9m18 0h13" stroke="#34d399" stroke-width="3.8" fill="none"/>
+    <path d="M35 96h20m7 0h34m7 0h10" stroke="#149164" stroke-width="2.8"/>
+    <!-- AES tunnel hub node -->
+    <circle cx="152" cy="70" r="6" fill="#064e3b" stroke="#6ee7b7" stroke-width="2"/>
+    <circle cx="152" cy="70" r="2.2" fill="#ecfdf5"/>
+    <!-- Subtle AES lock glyph inside top corner of terminal -->
+    <path d="M108 33v-2.5a3 3 0 0 1 6 0V33" fill="none" stroke="#6ee7b7" stroke-width="1.4"/>
+    <rect x="106.5" y="32.5" width="9" height="6" rx="1.2" fill="#34d399" stroke="none"/>
   </g>
 </svg>

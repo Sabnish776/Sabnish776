@@ -11,10 +11,14 @@ from xml.etree import ElementTree
 
 USER = "Sabnish776"
 OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "activity"
-COLORS = ("#173049", "#1086a9", "#10b8d3", "#29e8f1", "#abfff4")
-CYAN = "#58f5f5"
-WHITE = "#e8f5ff"
-MUTED = "#a4bfd6"
+COLORS = ("#122b20", "#0e6f4a", "#12aa6c", "#2fe598", "#b4f8d8")
+EMERALD = "#34d399"
+MINT = "#6ee7b7"
+WHITE = "#ecfdf5"
+MUTED = "#87b09c"
+PANEL_BG = "#05120d"
+PANEL_BORDER = "#164331"
+GRID_LINE = "#143829"
 
 
 @dataclass(frozen=True)
@@ -84,7 +88,7 @@ def panel(title, description, height, elements):
         f'width="1040" height="{height}" viewBox="0 0 1040 {height}" role="img" '
         'aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">',
         f'<title id="title">{title}</title><desc id="desc">{description}</desc>',
-        f'<rect x="1" y="1" width="1038" height="{height-2}" rx="18" fill="#071221" stroke="#193d54" stroke-width="2"/>',
+        f'<rect x="1" y="1" width="1038" height="{height-2}" rx="18" fill="{PANEL_BG}" stroke="{PANEL_BORDER}" stroke-width="2"/>',
         *elements, '</svg>', ''
     ])
 
@@ -93,17 +97,37 @@ def period(days):
     return f'{days[0].date:%d %b %Y} – {days[-1].date:%d %b %Y}'
 
 
+def longest_streak(days):
+    best = run = 0
+    for d in days:
+        run = run + 1 if d.count else 0
+        best = max(best, run)
+    return best
+
+
 def stats(days, repos):
     total = sum(d.count for d in days)
     active = sum(d.count > 0 for d in days)
-    items = []
-    for x, amount, title in [(42, repos, 'Public repositories'), (376, total, 'Contributions'), (704, active, 'Active days')]:
-        items += [label(x, 66, f'{amount:,}', 44, WHITE, weight=700), label(x, 96, title, 20)]
+    streak = longest_streak(days)
+    items = [
+        '<defs>'
+        '<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#6ee7b7"/><stop offset="1" stop-color="#047857"/></linearGradient>'
+        '<linearGradient id="topGlow" x2="1" y2="0"><stop stop-color="#10b981" stop-opacity=".1"/><stop offset=".5" stop-color="#34d399" stop-opacity=".85"/><stop offset="1" stop-color="#10b981" stop-opacity=".1"/></linearGradient>'
+        '</defs>',
+        '<rect x="40" y="1" width="960" height="2" fill="url(#topGlow)"/>',
+    ]
+    metrics = [
+        (40, repos, 'Public repositories'),
+        (294, total, 'Contributions'),
+        (554, active, 'Active days'),
+        (814, streak, 'Longest streak (days)'),
+    ]
+    for x, amount, title in metrics:
+        items += [label(x, 66, f'{amount:,}', 42, WHITE, weight=700), label(x, 96, title, 18)]
     items += [
-        '<path d="M335 30v70M664 30v70M40 123H1000" stroke="#224057" stroke-width="2"/>',
-        label(42, 162, 'Weekly contributions', 22, CYAN, weight=700),
+        '<path d="M260 30v70M520 30v70M780 30v70M40 123H1000" stroke="#1b4635" stroke-width="1.5"/>',
+        label(42, 162, 'Weekly contributions', 22, EMERALD, weight=700),
         label(1000, 162, period(days), 17, MUTED, 'end'),
-        '<defs><linearGradient id="bar" x2="0" y2="1"><stop stop-color="#6bfaf0"/><stop offset="1" stop-color="#008bc8"/></linearGradient></defs>',
     ]
     weeks = [days[i:i+7] for i in range(0, len(days), 7)]
     values = [sum(d.count for d in week) for week in weeks]
@@ -111,22 +135,22 @@ def stats(days, repos):
     for tick in (0, top // 2, top):
         y = 303 - tick * 108 / top
         items += [label(55, y + 5, tick, 15, MUTED, 'end'),
-                  f'<path d="M70 {y}H1000" stroke="#1b374e"/>']
+                  f'<path d="M70 {y}H1000" stroke="{GRID_LINE}"/>']
     for i, (week, value) in enumerate(zip(weeks, values)):
         x = round(70 + (i + .5) * 930 / len(weeks))
         height = round(108 * value / top, 1)
         if value:
-            items.append(f'<rect x="{x-6}" y="{303-height}" width="12" height="{height}" rx="2" fill="url(#bar)"/>')
+            items.append(f'<rect x="{x-6}" y="{303-height}" width="12" height="{height}" rx="2.5" fill="url(#bar)"/>')
         else:
-            items.append(f'<path d="M{x-5} 302h10" stroke="#32607b" stroke-width="2"/>')
+            items.append(f'<path d="M{x-5} 302h10" stroke="#1f5940" stroke-width="2"/>')
         if i % 8 == 0:
             items.append(label(x, 332, f'{week[0].date:%b %d}', 15, MUTED, 'middle'))
-    return panel("GitHub activity", f"{repos} public repositories. {total} contributions on {active} days, {period(days)}.", 355, items)
+    return panel("GitHub activity", f"{repos} public repositories. {total} contributions on {active} days, longest streak {streak} days, {period(days)}.", 355, items)
 
 
 def calendar_3d(days):
     """Project week and weekday axes into the page and draw back to front."""
-    items = [label(38, 44, "Contribution calendar", 22, CYAN, weight=700),
+    items = [label(38, 44, "Contribution calendar", 22, EMERALD, weight=700),
              label(1001, 44, period(days), 17, MUTED, "end")]
     columns = (len(days) + 6) // 7
     step = 850 / columns
@@ -191,7 +215,7 @@ def snake(days):
     left = (1040 - ((len(days)-1)//7) * pitch) // 2
     path = 'M' + ' '.join(f'{left+pitch*x},{76+pitch*y}' for x, y in points)
     seconds = round(length * .14, 2)
-    items = [label(38, 44, "Contribution snake", 22, CYAN, weight=700),
+    items = [label(38, 44, "Contribution snake", 22, EMERALD, weight=700),
              label(846, 42, 'Less', 16, MUTED, 'end'), label(966, 42, 'More', 16)]
     for i, color in enumerate(COLORS):
         items.append(f'<rect x="{860+i*20}" y="29" width="14" height="14" rx="3" fill="{color}"/>')
@@ -212,9 +236,9 @@ def snake(days):
                      f'<animateMotion begin="{i*.14:.2f}s" dur="{seconds}s" '
                      'rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion>'
                      f'<rect x="{-size/2}" y="{-size/2}" width="{size}" height="{size}" rx="4" '
-                     f'fill="{WHITE if not i else CYAN}" opacity="{1-i*.085:.2f}"/>')
+                     f'fill="{WHITE if not i else (MINT if i < 3 else EMERALD)}" opacity="{1-i*.085:.2f}"/>')
         if i == 0:
-            items.append('<path d="M4 -5v3M4 2v3" stroke="#021a33" stroke-width="3"/>')
+            items.append('<path d="M4 -5v3M4 2v3" stroke="#031a12" stroke-width="3"/>')
         items.append('</g>')
     return panel("Animated contribution snake", f"Following days with contributions, {period(days)}.", 219, items)
 

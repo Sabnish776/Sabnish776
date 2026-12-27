@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="experience">
+  <title>experience</title>
+  <rect x="1" y="1" width="30" height="30" rx="8" fill="#071f16" stroke="#1f7a54" stroke-width="1.5"/>
+  <rect x="6" y="11" width="20" height="13" rx="2.5" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="round"/><path d="M12 11V9a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M6 16.5h20" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+</svg>

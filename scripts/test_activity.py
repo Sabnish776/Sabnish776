@@ -28,6 +28,7 @@ class ProfileTests(unittest.TestCase):
         html = ''.join(example_grid(counts))
         days = activity.parse_days(html)
         self.assertEqual([d.count for d in days], counts)
+        self.assertEqual(activity.longest_streak(days), 1)
         self.assertTrue(all(d.date.weekday() == (i + 6) % 7 for i, d in enumerate(days)))
         points = activity.route(days)
         for a, b in zip(points, points[1:]):

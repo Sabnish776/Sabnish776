@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="94" viewBox="0 0 1040 94" role="img" aria-labelledby="title desc" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title id="title">Profile highlights</title>
+  <desc id="desc">Zoho Corporation Software Development Intern (June–July 2026), B.Tech IT with 9.32 CGPA at Rajalakshmi Engineering College, IBM Professional Java Developer Certificate, based in Chennai, India.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#061610"/><stop offset=".5" stop-color="#081f16"/><stop offset="1" stop-color="#061610"/>
+    </linearGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#10b981" stop-opacity=".1"/><stop offset=".5" stop-color="#34d399" stop-opacity=".9"/><stop offset="1" stop-color="#10b981" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1038" height="92" rx="16" fill="url(#bg)" stroke="#164331" stroke-width="2"/>
+  <rect x="40" y="1" width="960" height="2" fill="url(#topLine)"/>
+  <g stroke="#1b4635" stroke-width="1.5">
+    <path d="M260 22v50M520 22v50M780 22v50"/>
+  </g>
+  <!-- Col 1: Experience -->
+  <g transform="translate(30 0)">
+    <text x="0" y="30" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="1.4">EXPERIENCE</text>
+    <text x="0" y="55" font-size="20" font-weight="700" fill="#ecfdf5">Zoho Corporation</text>
+    <text x="0" y="75" font-size="13.5" fill="#87b09c">SWE Intern &#183; Jun&#8211;Jul 2026</text>
+  </g>
+  <!-- Col 2: Education -->
+  <g transform="translate(290 0)">
+    <text x="0" y="30" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="1.4">ACADEMICS</text>
+    <text x="0" y="55" font-size="20" font-weight="700" fill="#ecfdf5">9.32 CGPA</text>
+    <text x="0" y="75" font-size="13.5" fill="#87b09c">B.Tech IT &#183; REC &#39;28</text>
+  </g>
+  <!-- Col 3: Certification -->
+  <g transform="translate(550 0)">
+    <text x="0" y="30" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="1.4">CERTIFIED</text>
+    <text x="0" y="55" font-size="20" font-weight="700" fill="#ecfdf5">IBM Java Developer</text>
+    <text x="0" y="75" font-size="13.5" fill="#87b09c">Professional Certificate</text>
+  </g>
+  <!-- Col 4: Location -->
+  <g transform="translate(810 0)">
+    <text x="0" y="30" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="1.4">LOCATION</text>
+    <text x="0" y="55" font-size="20" font-weight="700" fill="#ecfdf5">Chennai, India</text>
+    <text x="0" y="75" font-size="13.5" fill="#87b09c">3rd Year Undergraduate</text>
+  </g>
+</svg>

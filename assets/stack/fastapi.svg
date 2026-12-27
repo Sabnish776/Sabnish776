@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="112" height="82" viewBox="0 0 112 82" role="img" aria-label="FastAPI">
   <title>FastAPI</title>
-  <rect x="2" y="2" width="108" height="76" rx="12" fill="#091727" stroke="#20445b" stroke-width="1.5"/>
-  <g transform="translate(40.4 13) scale(1.3)" fill="#42dfbf"><path d="M12 0C5.375 0 0 5.375 0 12c0 6.627 5.375 12 12 12 6.626 0 12-5.373 12-12 0-6.625-5.373-12-12-12zm-.624 21.62v-7.528H7.19L13.203 2.38v7.528h4.029L11.376 21.62z"/></g>
-  <text x="56" y="65" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#e0f3ff">FastAPI</text>
+  <rect x="2" y="2" width="108" height="76" rx="12" fill="#061610" stroke="#1b4d38" stroke-width="1.5"/>
+  <rect x="16" y="2" width="80" height="1.5" fill="#2dd4bf" opacity=".45"/>
+  <g transform="translate(40.4 13) scale(1.3)" fill="#2dd4bf"><path d="M12 0C5.375 0 0 5.375 0 12c0 6.627 5.375 12 12 12 6.626 0 12-5.373 12-12 0-6.625-5.373-12-12-12zm-.624 21.62v-7.528H7.19L13.203 2.38v7.528h4.029L11.376 21.62z"/></g>
+  <text x="56" y="65" font-family="Arial, 'Liberation Sans', sans-serif" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#ecfdf5">FastAPI</text>
 </svg>
