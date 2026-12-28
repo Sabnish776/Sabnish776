@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="219" viewBox="0 0 1040 219" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
-<title id="title">Animated contribution snake</title><desc id="desc">Following days with contributions, 28 Dec 2025 – 27 Dec 2026.</desc>
+<title id="title">Animated contribution snake</title><desc id="desc">Following days with contributions, 28 Dec 2025 – 28 Dec 2026.</desc>
 <rect x="1" y="1" width="1038" height="217" rx="18" fill="#05120d" stroke="#164331" stroke-width="2"/>
 <text x="38" y="44" text-anchor="start" font-size="22" font-weight="700" fill="#34d399">Contribution snake</text>
 <text x="846" y="42" text-anchor="end" font-size="16" font-weight="400" fill="#87b09c">Less</text>
@@ -431,7 +431,9 @@
 <rect x="963" y="177" width="14" height="14" rx="3" fill="#122b20"/>
 <rect x="981" y="69" width="14" height="14" rx="3" fill="#122b20"/>
 <rect x="981" y="69" width="14" height="14" rx="3" fill="#0e6f4a"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.91347;0.91447;.97;1" calcMode="linear" dur="21.28s" repeatCount="indefinite"/></rect>
-<defs><path id="route" d="M16,130 34,130 34,94 52,94 70,94 70,148 88,148 106,148 106,166 124,166 124,184 142,184 142,148 142,130 142,76 160,76 160,112 160,148 250,148 250,166 250,184 268,184 268,76 286,76 286,94 286,148 286,184 304,184 304,130 322,130 340,130 340,112 340,94 340,76 358,76 358,130 376,130 376,148 394,148 484,148 484,130 484,112 502,112 502,130 502,148 502,166 520,166 520,148 520,112 520,94 538,94 538,112 610,112 610,166 628,166 664,166 664,184 682,184 682,94 700,94 700,112 700,130 700,148 718,148 718,94 718,76 736,76 736,112 736,130 754,130 772,130 772,112 808,112 826,112 826,166 880,166 880,94 898,94 898,76 934,76 934,94 952,94 952,130 970,130 988,130 988,76 1222,76"/></defs>
+<rect x="981" y="87" width="14" height="14" rx="3" fill="#122b20"/>
+<rect x="981" y="87" width="14" height="14" rx="3" fill="#12aa6c"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.90689;0.90789;.97;1" calcMode="linear" dur="21.28s" repeatCount="indefinite"/></rect>
+<defs><path id="route" d="M16,130 34,130 34,94 52,94 70,94 70,148 88,148 106,148 106,166 124,166 124,184 142,184 142,148 142,130 142,76 160,76 160,112 160,148 250,148 250,166 250,184 268,184 268,76 286,76 286,94 286,148 286,184 304,184 304,130 322,130 340,130 340,112 340,94 340,76 358,76 358,130 376,130 376,148 394,148 484,148 484,130 484,112 502,112 502,130 502,148 502,166 520,166 520,148 520,112 520,94 538,94 538,112 610,112 610,166 628,166 664,166 664,184 682,184 682,94 700,94 700,112 700,130 700,148 718,148 718,94 718,76 736,76 736,112 736,130 754,130 772,130 772,112 808,112 826,112 826,166 880,166 880,94 898,94 898,76 934,76 934,94 952,94 952,130 970,130 988,130 988,94 988,76 1222,76"/></defs>
 <g visibility="hidden"><set attributeName="visibility" to="visible" begin="1.26s"/><animateMotion begin="1.26s" dur="21.28s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-4.9" y="-4.9" width="9.8" height="9.8" rx="4" fill="#34d399" opacity="0.23"/>
 </g>
 <g visibility="hidden"><set attributeName="visibility" to="visible" begin="1.12s"/><animateMotion begin="1.12s" dur="21.28s" rotate="auto" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion><rect x="-5.3" y="-5.3" width="10.6" height="10.6" rx="4" fill="#34d399" opacity="0.32"/>
